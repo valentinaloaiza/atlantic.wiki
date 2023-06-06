@@ -1,4 +1,4 @@
-_Nombre del proyecto: ATLANTIC_
+_Nombre del proyecto: ATLANTIC
 
 _Integrantes:_
 
